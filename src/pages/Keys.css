@@ -1,0 +1,12 @@
+.register-form {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.register-form input { flex: 1; min-width: 150px; }
+.btn-register { background: #4361ee; color: white; }
+.btn-delete   { background: transparent; border: 1px solid #e63946; color: #e63946; }
+.btn-delete:hover { background: #e63946; color: white; }

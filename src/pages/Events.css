@@ -1,0 +1,14 @@
+.events-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.btn-clear { background: transparent; border: 1px solid #e63946; color: #e63946; }
+.btn-clear:hover { background: #e63946; color: white; }
+
+.event-tag { padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; background: #222; color: #ccc; }
+.event-SuccessKeyUnlock, .event-RemoteUnlock { background: #2d6a4f; color: #b7e4c7; }
+.event-FailKeyUnlock, .event-RemoteLock      { background: #6b2737; color: #ffb3c1; }
+.event-Open                                  { background: #1d3557; color: #a8dadc; }
